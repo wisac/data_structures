@@ -1,3 +1,5 @@
 build/
 main.cpp
 main_test.txt
+config.bat
+node_modules
